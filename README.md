@@ -1,6 +1,9 @@
 # SEPTA Regional Rail, Metro and bus connector for Claude
 
-**Public MCP URL:** https://septa-mcp-60753635813.us-east4.run.app/mcp
+**Public MCP URL:** https://owenhealy.com/mcp/septa
+
+(The original address, https://septa-mcp-60753635813.us-east4.run.app/mcp, still works; the
+new one forwards to it.)
 
 An MCP server that lets Claude answer questions like:
 
