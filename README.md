@@ -18,6 +18,8 @@ To use it, add the MCP URL to your setup:
 
 No login or API key is required. All tools are read-only and use SEPTA's public data.
 
+To see the MCP requests and their responses, see https://owenhealy.com/mcp/septa/test
+
 ## What it covers
 
 - **Regional Rail, Metro, and buses:** Regional Rail lines, the subway (L1 Market-Frankford Line, B1–B3 Broad Street Line), trolleys (T1–T5, G1, D1, D2), the M1 Norristown High Speed Line, and SEPTA buses.
